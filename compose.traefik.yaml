@@ -34,7 +34,7 @@
 
 services:
   traefik:
-    image: ${KOMOGENTIC_TRAEFIK_IMAGE:-traefik:v3.7}
+    image: ${KOMOGENTIC_TRAEFIK_IMAGE:-traefik:v3.8}
     restart: unless-stopped
     command:
       - --global.checkNewVersion=false
